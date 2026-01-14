@@ -11,6 +11,7 @@ dependencies = [
   "rasterio>=1.3",
   "typer>=0.12",
   "rich>=13.7",
+  "ipykernel>=7.1.0",
 ]
 
 [project.scripts]
@@ -22,6 +23,7 @@ dev = [
   "ruff>=0.6",
   "mypy>=1.10",
   "types-setuptools",
+  "ipykernel>=6",
 ]
 
 [tool.uv]

@@ -13,6 +13,9 @@ dependencies = [
   "rich>=13.7",
 ]
 
+[project.scripts]
+topo-2-mesh = "topo_2_mesh.cli:main"
+
 [project.optional-dependencies]
 dev = [
   "pytest>=8",
@@ -31,6 +34,7 @@ dev = [
 # an index and allow prereleases only if you explicitly opt in.
 index-url = "https://pypi.org/simple"
 prerelease = "disallow"
+cache-dir = ".uv-cache"
 
 [tool.ruff]
 line-length = 100
